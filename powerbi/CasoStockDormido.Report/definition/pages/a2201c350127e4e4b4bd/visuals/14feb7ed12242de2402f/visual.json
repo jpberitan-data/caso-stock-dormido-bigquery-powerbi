@@ -1,0 +1,160 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "14feb7ed12242de2402f",
+  "position": {
+    "x": 868,
+    "y": 358,
+    "z": 14,
+    "width": 380,
+    "height": 342,
+    "tabOrder": 14
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "La regla del pedido",
+                    "textStyle": {
+                      "fontFamily": "Roboto, 'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif",
+                      "fontSize": "12pt",
+                      "color": "#C7AB6E",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Se pide cuando lo que queda no alcanza para los días que tarda el proveedor más una semana. Se compra para un mes más.",
+                    "textStyle": {
+                      "fontFamily": "Roboto, 'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif",
+                      "fontSize": "11pt",
+                      "color": "#FFFAF4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Lo que no se vendió en seis meses, o vende menos de uno por mes, no entra, aunque el precio por cantidad sea bueno. En el año se fueron $ 283 mil en productos que ya sobraban.",
+                    "textStyle": {
+                      "fontFamily": "Roboto, 'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif",
+                      "fontSize": "11pt",
+                      "color": "#FFFAF4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "El pedido sale $ 445 mil. En la estantería duermen $ 486 mil.",
+                    "textStyle": {
+                      "fontFamily": "Roboto, 'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif",
+                      "fontSize": "11pt",
+                      "color": "#FFFAF4"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "(Total, sin filtros.)",
+                    "textStyle": {
+                      "fontFamily": "Roboto, 'Segoe UI', wf_segoe-ui_normal, helvetica, arial, sans-serif",
+                      "fontSize": "11pt",
+                      "color": "#FFFAF4"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'La regla del pedido Se pide cuando lo que queda no alcanza para los días que tarda el proveedor más una semana. Se compra para un mes más. Lo que no se vendió en seis meses, o vende menos de uno por mes, no entra, aunque el precio por cantidad sea bueno. En el año se fueron $ 283 mil en productos que ya sobraban. El pedido sale $ 445 mil. En la estantería duermen $ 486 mil. (Total, sin filtros.)'"
+                }
+              }
+            },
+            "keepLayerOrder": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

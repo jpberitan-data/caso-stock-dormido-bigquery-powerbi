@@ -1,0 +1,81 @@
+table Pedido
+	lineageTag: e2964718-a9a4-516d-8608-873c43a1828f
+
+	column 'cod_producto'
+		dataType: string
+		isHidden
+		lineageTag: 935013da-4da6-5803-a9f9-1e6a03891944
+		summarizeBy: none
+		sourceColumn: cod_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'dias_de_entrega'
+		dataType: int64
+		isHidden
+		lineageTag: bac4b438-d59c-52c1-aa9c-78d45721dcdd
+		summarizeBy: none
+		sourceColumn: dias_de_entrega
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'stock'
+		dataType: int64
+		isHidden
+		lineageTag: b35bba5f-0210-5823-8136-52c56d6a761a
+		summarizeBy: none
+		sourceColumn: stock
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'vende_por_mes'
+		dataType: double
+		isHidden
+		lineageTag: 3f893e3b-f8ef-57d6-851b-11fa41474d9a
+		summarizeBy: none
+		sourceColumn: vende_por_mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'punto_de_pedido'
+		dataType: int64
+		isHidden
+		lineageTag: 4540f774-e615-509c-afd8-4932d2943cc3
+		summarizeBy: none
+		sourceColumn: punto_de_pedido
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'comprar'
+		dataType: int64
+		isHidden
+		lineageTag: d43c352e-b569-58ad-975d-13b941e4ae62
+		summarizeBy: none
+		sourceColumn: comprar
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'plata'
+		dataType: double
+		isHidden
+		lineageTag: 870d9ede-335a-5e32-b95d-3b4d1613f15a
+		summarizeBy: none
+		sourceColumn: plata
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Pedido = m
+		mode: import
+		source =
+				let
+				    Origen = GoogleBigQuery.Database([BillingProject = Proyecto]),
+				    Base = Origen{[Name = Proyecto]}[Data],
+				    Esquema = Base{[Name = "repuestos", Kind = "Schema"]}[Data],
+				    Tabla = Esquema{[Name = "pedido_sugerido", Kind = "Table"]}[Data],
+				    Columnas = Table.SelectColumns(Tabla, {"cod_producto", "dias_de_entrega", "stock", "vende_por_mes", "punto_de_pedido", "comprar", "plata"}),
+				    Tipos = Table.TransformColumnTypes(Columnas, {{"cod_producto", type text}, {"dias_de_entrega", Int64.Type}, {"stock", Int64.Type}, {"vende_por_mes", type number}, {"punto_de_pedido", Int64.Type}, {"comprar", Int64.Type}, {"plata", type number}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,20 @@
+relationship 79580aac-a6e2-5c7b-b985-b515d20ea00f
+	fromColumn: Diario.fecha
+	toColumn: Calendario.Date
+
+relationship 06d94bb8-ee6a-5c65-b367-1a4eed13876f
+	fromColumn: Diario.cod_producto
+	toColumn: Productos.cod_producto
+
+relationship b3f94a8b-ae72-5150-b2fe-5792fc91fa3e
+	fromColumn: Mensual.mes
+	toColumn: Calendario.Date
+
+relationship 9f9ba980-3023-5e51-b67f-c9f87af97f68
+	fromColumn: Mensual.cod_producto
+	toColumn: Productos.cod_producto
+
+relationship 32492c49-aef5-5d6f-98f5-893e2e016f69
+	fromColumn: Pedido.cod_producto
+	toColumn: Productos.cod_producto
+

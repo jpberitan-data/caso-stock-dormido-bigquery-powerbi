@@ -1,0 +1,171 @@
+cod_producto,producto,rubro,proveedor,dias_de_entrega,costo,precio
+R001,Cubierta 2.50-17,Cubiertas,Proveedor Sur,12,1124,1840
+R002,Cubierta 2.75-17,Cubiertas,Proveedor Sur,12,1450,2145
+R003,Cubierta 2.75-18,Cubiertas,Proveedor Sur,12,1656,2780
+R004,Cubierta 3.00-18,Cubiertas,Proveedor Sur,12,1251,1810
+R005,Cubierta 80/100-14,Cubiertas,Proveedor Sur,12,1728,2475
+R006,Cubierta 90/90-14,Cubiertas,Proveedor Norte,6,1629,2540
+R007,Cubierta 90/90-18,Cubiertas,Proveedor Sur,12,1965,2920
+R008,Cubierta 100/90-17,Cubiertas,Proveedor Sur,12,2022,3465
+R009,Cubierta 100/90-18,Cubiertas,Proveedor Sur,12,2081,3250
+R010,Cubierta 110/80-17,Cubiertas,Proveedor Sur,12,2011,3045
+R011,Cubierta 110/90-17,Cubiertas,Proveedor Sur,12,1342,2225
+R012,Cubierta 120/70-17,Cubiertas,Proveedor Sur,12,1424,2350
+R013,Cubierta 120/80-17,Cubiertas,Proveedor Sur,12,1722,2890
+R014,Cubierta 120/90-17,Cubiertas,Proveedor Sur,12,1974,2860
+R015,Cubierta 130/70-17,Cubiertas,Proveedor Sur,12,1616,2395
+R016,Cubierta 140/70-17,Cubiertas,Proveedor Norte,6,2018,3385
+R017,Cámara aro 14,Cámaras,Proveedor Sur,12,219,325
+R018,Cámara aro 16,Cámaras,Proveedor Norte,6,208,320
+R019,Cámara aro 17,Cámaras,Proveedor Sur,12,196,325
+R020,Cámara aro 18,Cámaras,Proveedor Norte,6,215,360
+R021,Cámara aro 19,Cámaras,Proveedor Norte,6,260,390
+R022,Cámara aro 21,Cámaras,Proveedor Norte,6,239,410
+R023,Cadena 420 x 106,Cadenas,Importador del Plata,35,625,910
+R024,Cadena 420 x 118,Cadenas,Importador del Plata,35,831,1220
+R025,Cadena 428 x 112,Cadenas,Proveedor Norte,6,665,1085
+R026,Cadena 428 x 118,Cadenas,Proveedor Norte,6,635,970
+R027,Cadena 428 x 128,Cadenas,Proveedor Norte,6,722,1195
+R028,Cadena 520 x 112,Cadenas,Proveedor Sur,12,753,1265
+R029,Cadena 520 x 120,Cadenas,Proveedor Norte,6,833,1185
+R030,Piñón 13 dientes,Transmisión,Proveedor Sur,12,346,590
+R031,Piñón 14 dientes,Transmisión,Proveedor Norte,6,247,395
+R032,Piñón 15 dientes,Transmisión,Proveedor Norte,6,400,655
+R033,Piñón 16 dientes,Transmisión,Proveedor Norte,6,478,685
+R034,Piñón 17 dientes,Transmisión,Importador del Plata,35,299,450
+R035,Corona 36 dientes,Transmisión,Proveedor Norte,6,440,650
+R036,Corona 38 dientes,Transmisión,Proveedor Norte,6,372,625
+R037,Corona 40 dientes,Transmisión,Proveedor Norte,6,453,675
+R038,Corona 41 dientes,Transmisión,Proveedor Norte,6,349,580
+R039,Corona 42 dientes,Transmisión,Proveedor Sur,12,546,885
+R040,Corona 43 dientes,Transmisión,Proveedor Norte,6,572,830
+R041,Corona 45 dientes,Transmisión,Proveedor Norte,6,535,870
+R042,Corona 47 dientes,Transmisión,Proveedor Norte,6,406,595
+R043,Corona 50 dientes,Transmisión,Proveedor Norte,6,598,950
+R044,Batería 12 V 4 Ah,Baterías,Proveedor Norte,6,1328,1960
+R045,Batería 12 V 5 Ah,Baterías,Proveedor Norte,6,1176,1995
+R046,"Batería 12 V 6,5 Ah",Baterías,Importador del Plata,35,1469,2120
+R047,Batería 12 V 7 Ah,Baterías,Proveedor Norte,6,1494,2160
+R048,Batería 12 V 9 Ah,Baterías,Importador del Plata,35,1642,2445
+R049,Batería 12 V 12 Ah,Baterías,Proveedor Sur,12,1630,2710
+R050,Bujía corta,Bujías,Proveedor Sur,12,131,205
+R051,Bujía corta resistiva,Bujías,Proveedor Norte,6,270,430
+R052,Bujía larga,Bujías,Proveedor Norte,6,258,435
+R053,Bujía larga resistiva,Bujías,Proveedor Sur,12,302,435
+R054,Bujía iridio corta,Bujías,Proveedor Sur,12,245,405
+R055,Bujía iridio larga,Bujías,Proveedor Sur,12,251,385
+R056,Pastillas mod. A,Frenos,Proveedor Norte,6,285,435
+R057,Pastillas mod. B,Frenos,Proveedor Sur,12,279,460
+R058,Pastillas mod. C,Frenos,Proveedor Norte,6,600,885
+R059,Pastillas mod. D,Frenos,Proveedor Sur,12,373,625
+R060,Pastillas mod. E,Frenos,Proveedor Norte,6,247,415
+R061,Pastillas mod. F,Frenos,Proveedor Sur,12,302,480
+R062,Pastillas mod. G,Frenos,Proveedor Sur,12,432,735
+R063,Pastillas mod. H,Frenos,Proveedor Sur,12,697,1015
+R064,Pastillas mod. J,Frenos,Proveedor Sur,12,686,1090
+R065,Pastillas mod. K,Frenos,Proveedor Sur,12,379,630
+R066,Zapatas mod. A,Frenos,Proveedor Sur,12,361,530
+R067,Zapatas mod. B,Frenos,Proveedor Norte,6,551,820
+R068,Zapatas mod. C,Frenos,Proveedor Sur,12,571,825
+R069,Zapatas mod. D,Frenos,Proveedor Sur,12,462,765
+R070,Zapatas mod. E,Frenos,Proveedor Sur,12,377,540
+R071,Zapatas mod. F,Frenos,Proveedor Sur,12,514,820
+R072,Líquido de freno 250 cc,Frenos,Proveedor Sur,12,531,775
+R073,Disco delantero mod. A,Frenos,Proveedor Norte,6,551,840
+R074,Disco delantero mod. B,Frenos,Proveedor Sur,12,492,840
+R075,Disco trasero mod. A,Frenos,Proveedor Sur,12,850,1215
+R076,Filtro de aire mod. A,Filtros,Proveedor Norte,6,157,245
+R077,Filtro de aire mod. B,Filtros,Proveedor Sur,12,208,320
+R078,Filtro de aire mod. C,Filtros,Proveedor Norte,6,245,400
+R079,Filtro de aire mod. D,Filtros,Proveedor Norte,6,243,365
+R080,Filtro de aire mod. E,Filtros,Proveedor Norte,6,224,330
+R081,Filtro de aire mod. F,Filtros,Proveedor Norte,6,237,390
+R082,Filtro de aire mod. G,Filtros,Importador del Plata,35,169,260
+R083,Filtro de aire mod. H,Filtros,Proveedor Norte,6,269,440
+R084,Filtro de aceite mod. A,Filtros,Proveedor Norte,6,294,435
+R085,Filtro de aceite mod. B,Filtros,Proveedor Norte,6,255,410
+R086,Filtro de aceite mod. C,Filtros,Proveedor Norte,6,277,425
+R087,Filtro de aceite mod. D,Filtros,Proveedor Norte,6,246,360
+R088,Filtro de aceite mod. E,Filtros,Proveedor Norte,6,239,410
+R089,Filtro de nafta,Filtros,Proveedor Norte,6,317,525
+R090,Aceite 4T 1 L,Lubricantes,Proveedor Norte,6,189,290
+R091,Aceite 4T sintético 1 L,Lubricantes,Proveedor Norte,6,320,535
+R092,Aceite 2T 500 cc,Lubricantes,Proveedor Norte,6,371,595
+R093,Aceite de caja 1 L,Lubricantes,Proveedor Norte,6,254,400
+R094,Grasa para cadena,Lubricantes,Proveedor Sur,12,456,715
+R095,Limpiador de carburador,Lubricantes,Proveedor Norte,6,439,640
+R096,Lámpara de faro común,Luces,Proveedor Sur,12,316,525
+R097,Lámpara de faro LED,Luces,Proveedor Sur,12,334,555
+R098,Lámpara de stop,Luces,Proveedor Sur,12,123,180
+R099,Lámpara de giro,Luces,Proveedor Sur,12,567,930
+R100,Giro delantero,Luces,Proveedor Sur,12,504,730
+R101,Giro trasero,Luces,Proveedor Sur,12,278,425
+R102,Faro trasero mod. A,Luces,Proveedor Sur,12,284,435
+R103,Faro trasero mod. B,Luces,Importador del Plata,35,456,775
+R104,Relé de giros,Luces,Proveedor Sur,12,714,1170
+R105,Espejo izquierdo mod. A,Espejos y manillar,Importador del Plata,35,229,345
+R106,Espejo izquierdo mod. B,Espejos y manillar,Importador del Plata,35,130,185
+R107,Espejo izquierdo mod. C,Espejos y manillar,Importador del Plata,35,192,305
+R108,Espejo izquierdo mod. D,Espejos y manillar,Importador del Plata,35,266,380
+R109,Espejo izquierdo mod. E,Espejos y manillar,Importador del Plata,35,312,500
+R110,Espejo derecho mod. A,Espejos y manillar,Importador del Plata,35,241,385
+R111,Espejo derecho mod. B,Espejos y manillar,Importador del Plata,35,312,515
+R112,Espejo derecho mod. C,Espejos y manillar,Importador del Plata,35,194,300
+R113,Espejo derecho mod. D,Espejos y manillar,Proveedor Sur,12,283,435
+R114,Espejo derecho mod. E,Espejos y manillar,Importador del Plata,35,207,355
+R115,Manija de freno mod. A,Espejos y manillar,Importador del Plata,35,310,490
+R116,Manija de freno mod. B,Espejos y manillar,Importador del Plata,35,223,345
+R117,Manija de freno mod. C,Espejos y manillar,Proveedor Norte,6,274,430
+R118,Manija de embrague mod. A,Espejos y manillar,Importador del Plata,35,224,320
+R119,Manija de embrague mod. B,Espejos y manillar,Importador del Plata,35,300,440
+R120,Manija de embrague mod. C,Espejos y manillar,Importador del Plata,35,342,490
+R121,Puños de goma,Espejos y manillar,Importador del Plata,35,236,350
+R122,Puños deportivos,Espejos y manillar,Importador del Plata,35,334,545
+R123,Cable de embrague mod. A,Cables,Proveedor Sur,12,108,180
+R124,Cable de embrague mod. B,Cables,Proveedor Sur,12,165,275
+R125,Cable de embrague mod. C,Cables,Proveedor Sur,12,171,270
+R126,Cable de embrague mod. D,Cables,Proveedor Sur,12,178,285
+R127,Cable de acelerador mod. A,Cables,Importador del Plata,35,171,285
+R128,Cable de acelerador mod. B,Cables,Proveedor Sur,12,163,240
+R129,Cable de acelerador mod. C,Cables,Proveedor Sur,12,145,250
+R130,Cable de acelerador mod. D,Cables,Proveedor Sur,12,207,355
+R131,Cable de freno mod. A,Cables,Importador del Plata,35,191,320
+R132,Cable de freno mod. B,Cables,Proveedor Sur,12,152,230
+R133,Cable de freno mod. C,Cables,Proveedor Sur,12,157,250
+R134,Cable de freno mod. D,Cables,Proveedor Sur,12,187,300
+R135,Juego de juntas mod. A,Motor,Proveedor Norte,6,497,795
+R136,Juego de juntas mod. B,Motor,Proveedor Sur,12,1904,3265
+R137,Juego de juntas mod. C,Motor,Proveedor Norte,6,1933,2780
+R138,Juego de juntas mod. D,Motor,Proveedor Norte,6,891,1525
+R139,Juego de juntas mod. E,Motor,Proveedor Norte,6,1960,2820
+R140,Juego de juntas mod. F,Motor,Proveedor Sur,12,702,1090
+R141,Kit de cilindro mod. A,Motor,Proveedor Sur,12,1690,2700
+R142,Kit de cilindro mod. B,Motor,Proveedor Norte,6,2047,3475
+R143,Kit de cilindro mod. C,Motor,Proveedor Sur,12,1791,2795
+R144,Kit de cilindro mod. D,Motor,Proveedor Norte,6,1813,2815
+R145,Kit de cilindro mod. E,Motor,Importador del Plata,35,1907,2970
+R146,Carburador mod. A,Motor,Proveedor Sur,12,1285,2145
+R147,Carburador mod. B,Motor,Importador del Plata,35,2597,4020
+R148,Carburador mod. C,Motor,Proveedor Norte,6,2290,3655
+R149,Carburador mod. D,Motor,Proveedor Norte,6,1649,2515
+R150,Retenes de horquilla,Motor,Proveedor Norte,6,3325,4940
+R151,Rulemán de rueda,Motor,Proveedor Norte,6,2643,4120
+R152,Disco de embrague mod. A,Motor,Proveedor Norte,6,2459,3705
+R153,Disco de embrague mod. B,Motor,Proveedor Norte,6,2879,4840
+R154,Funda para moto,Accesorios,Proveedor Sur,12,1429,2175
+R155,Baúl 30 L,Accesorios,Proveedor Sur,12,1357,2190
+R156,Baúl 45 L,Accesorios,Importador del Plata,35,403,585
+R157,Parrilla trasera mod. A,Accesorios,Importador del Plata,35,1811,3070
+R158,Parrilla trasera mod. B,Accesorios,Importador del Plata,35,1536,2490
+R159,Candado de disco,Accesorios,Proveedor Sur,12,1970,3030
+R160,Traba de manubrio,Accesorios,Importador del Plata,35,1509,2180
+R161,Soporte de celular,Accesorios,Importador del Plata,35,1665,2535
+R162,Guantes de verano,Accesorios,Importador del Plata,35,2010,2935
+R163,Guantes de invierno,Accesorios,Importador del Plata,35,1177,1980
+R164,Casco talle S,Accesorios,Proveedor Norte,6,1330,2240
+R165,Casco talle M,Accesorios,Importador del Plata,35,1779,2545
+R166,Casco talle L,Accesorios,Importador del Plata,35,2437,3720
+R167,Casco talle XL,Accesorios,Importador del Plata,35,1432,2220
+R168,Impermeable talle M,Accesorios,Importador del Plata,35,1279,2060
+R169,Impermeable talle L,Accesorios,Importador del Plata,35,2179,3495
+R170,Impermeable talle XL,Accesorios,Importador del Plata,35,2668,4195

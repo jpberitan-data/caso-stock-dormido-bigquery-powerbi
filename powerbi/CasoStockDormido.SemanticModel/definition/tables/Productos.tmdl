@@ -1,0 +1,178 @@
+table Productos
+	lineageTag: d62ac448-0c81-5b69-a304-6effbedaedc4
+
+	column 'cod_producto'
+		dataType: string
+		isHidden
+		lineageTag: f9f8e2e8-6d3e-5ef0-9f59-c07d68c76b45
+		summarizeBy: none
+		sourceColumn: cod_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'producto'
+		dataType: string
+		lineageTag: ef70fb6b-4608-58d5-833c-a5e98e4bab89
+		summarizeBy: none
+		sourceColumn: producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'rubro'
+		dataType: string
+		lineageTag: 00dc6e4c-1227-5a27-9a1d-893bc27ed10d
+		summarizeBy: none
+		sourceColumn: rubro
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'proveedor'
+		dataType: string
+		lineageTag: 2cf0f6f8-bd57-59c9-bdb9-ea2ac5fb668d
+		summarizeBy: none
+		sourceColumn: proveedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'dias_de_entrega'
+		dataType: int64
+		isHidden
+		lineageTag: 5349cfc8-3773-5f22-9988-c5e06510d6df
+		summarizeBy: none
+		sourceColumn: dias_de_entrega
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'costo'
+		dataType: double
+		isHidden
+		lineageTag: 7c50c5a3-5268-5354-b671-c37b42f41147
+		summarizeBy: none
+		sourceColumn: costo
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'precio'
+		dataType: double
+		isHidden
+		lineageTag: 3aed835a-1092-583f-9d13-9e97629dd477
+		summarizeBy: none
+		sourceColumn: precio
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'stock'
+		dataType: int64
+		isHidden
+		lineageTag: f2ff55fa-51dd-5d5d-b351-7d61261d5a22
+		summarizeBy: none
+		sourceColumn: stock
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'plata_en_stock'
+		dataType: double
+		isHidden
+		lineageTag: fff08fe9-6350-5843-8ed2-ffd868888fb7
+		summarizeBy: none
+		sourceColumn: plata_en_stock
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'vendido_12m'
+		dataType: int64
+		isHidden
+		lineageTag: cff47ec7-7358-5903-8825-9bc1be159342
+		summarizeBy: none
+		sourceColumn: vendido_12m
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'venta_12m'
+		dataType: double
+		isHidden
+		lineageTag: 8448c04b-5587-5be5-9754-c8035ecc9aa0
+		summarizeBy: none
+		sourceColumn: venta_12m
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ganancia_12m'
+		dataType: double
+		isHidden
+		lineageTag: 4c23469c-799f-5535-830e-a9f3ab1ea1d1
+		summarizeBy: none
+		sourceColumn: ganancia_12m
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'comprado_12m'
+		dataType: int64
+		isHidden
+		lineageTag: 3f316f30-3fe6-5596-81e1-b1bb935f77e1
+		summarizeBy: none
+		sourceColumn: comprado_12m
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ultima_compra'
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 5146d82a-3c5f-5fda-9124-dd712bee7fb7
+		summarizeBy: none
+		sourceColumn: ultima_compra
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ultima_venta'
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: f04965a9-3f4f-52a4-aa79-f40b1adbd69d
+		summarizeBy: none
+		sourceColumn: ultima_venta
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'dias_sin_stock'
+		dataType: int64
+		isHidden
+		lineageTag: 97c2e2c9-dfed-5f9c-8882-c0b8fa927d50
+		summarizeBy: none
+		sourceColumn: dias_sin_stock
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'ganancia_perdida'
+		dataType: double
+		isHidden
+		lineageTag: 4f794372-0202-5e0d-92f3-921e7d1ae1bd
+		summarizeBy: none
+		sourceColumn: ganancia_perdida
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'situacion'
+		dataType: string
+		lineageTag: 177428e0-b25a-5f64-99a1-dec62f96c5a0
+		summarizeBy: none
+		sourceColumn: situacion
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Productos = m
+		mode: import
+		source =
+				let
+				    Origen = GoogleBigQuery.Database([BillingProject = Proyecto]),
+				    Base = Origen{[Name = Proyecto]}[Data],
+				    Esquema = Base{[Name = "repuestos", Kind = "Schema"]}[Data],
+				    Tabla = Esquema{[Name = "cierre", Kind = "Table"]}[Data],
+				    Columnas = Table.SelectColumns(Tabla, {"cod_producto", "producto", "rubro", "proveedor", "dias_de_entrega", "costo", "precio", "stock", "plata_en_stock", "vendido_12m", "venta_12m", "ganancia_12m", "comprado_12m", "ultima_compra", "ultima_venta", "dias_sin_stock", "ganancia_perdida", "situacion"}),
+				    Tipos = Table.TransformColumnTypes(Columnas, {{"cod_producto", type text}, {"producto", type text}, {"rubro", type text}, {"proveedor", type text}, {"dias_de_entrega", Int64.Type}, {"costo", type number}, {"precio", type number}, {"stock", Int64.Type}, {"plata_en_stock", type number}, {"vendido_12m", Int64.Type}, {"venta_12m", type number}, {"ganancia_12m", type number}, {"comprado_12m", Int64.Type}, {"ultima_compra", type date}, {"ultima_venta", type date}, {"dias_sin_stock", Int64.Type}, {"ganancia_perdida", type number}, {"situacion", type text}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

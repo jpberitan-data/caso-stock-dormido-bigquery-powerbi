@@ -1,0 +1,27 @@
+table Descuento
+	lineageTag: 0612bbb9-723a-5d9d-abf6-35939b1560b9
+
+	column 'Descuento sobre el precio'
+		dataType: string
+		lineageTag: 7c7dfe3e-33e1-5c7d-97bb-8962bcdd321f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Descuento sobre el precio]
+		sortByColumn: 'Valor'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Valor'
+		dataType: int64
+		isHidden
+		lineageTag: f6176a66-7a49-5117-9f4c-4075a4fde81a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Valor]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Descuento = calculated
+		mode: import
+		source = DATATABLE ( "Descuento sobre el precio", STRING, "Valor", INTEGER, { { "0% menos", 0 }, { "20% menos", 20 }, { "30% menos", 30 }, { "40% menos", 40 }, { "50% menos", 50 }, { "60% menos", 60 } } )
+

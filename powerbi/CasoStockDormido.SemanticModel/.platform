@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "CasoStockDormido"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "7d45dc42-1b46-55ac-a3bc-21ecc01c24b7"
+  }
+}

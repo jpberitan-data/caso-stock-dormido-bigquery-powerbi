@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CasoStockDormido"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "f5b348fc-4d8f-5a9e-b50d-7fd4979827e1"
+  }
+}

@@ -1,0 +1,54 @@
+table Mensual
+	lineageTag: cae3f9ba-8580-5b1d-9c15-fe6127811b70
+
+	column 'mes'
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 58bdb0e3-93a6-5fa7-a873-6882949d1fb4
+		summarizeBy: none
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'cod_producto'
+		dataType: string
+		isHidden
+		lineageTag: 30660043-0599-5e7e-bace-cc9b2badb7b0
+		summarizeBy: none
+		sourceColumn: cod_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'plata'
+		dataType: double
+		isHidden
+		lineageTag: 288f942e-7a1d-54d6-8705-b598c0083aa0
+		summarizeBy: none
+		sourceColumn: plata
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'grupo'
+		dataType: string
+		lineageTag: f56c22e0-d7c3-5009-a08d-2d47775f6701
+		summarizeBy: none
+		sourceColumn: grupo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Mensual = m
+		mode: import
+		source =
+				let
+				    Origen = GoogleBigQuery.Database([BillingProject = Proyecto]),
+				    Base = Origen{[Name = Proyecto]}[Data],
+				    Esquema = Base{[Name = "repuestos", Kind = "Schema"]}[Data],
+				    Tabla = Esquema{[Name = "stock_por_mes", Kind = "Table"]}[Data],
+				    Columnas = Table.SelectColumns(Tabla, {"mes", "cod_producto", "plata", "grupo"}),
+				    Tipos = Table.TransformColumnTypes(Columnas, {{"mes", type date}, {"cod_producto", type text}, {"plata", type number}, {"grupo", type text}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

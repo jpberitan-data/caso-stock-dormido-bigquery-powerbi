@@ -1,0 +1,46 @@
+table Diario
+	lineageTag: 49d7eb9d-96e3-5e2f-b68e-f50da8ff9dba
+
+	column 'cod_producto'
+		dataType: string
+		isHidden
+		lineageTag: 1ae72859-16dc-5f43-917b-4f46c178b980
+		summarizeBy: none
+		sourceColumn: cod_producto
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'fecha'
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 7b837a64-890d-5fca-85c1-a4681e664629
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'stock'
+		dataType: int64
+		isHidden
+		lineageTag: 3f85ac8c-d413-568a-b35b-533be0a50175
+		summarizeBy: none
+		sourceColumn: stock
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Diario = m
+		mode: import
+		source =
+				let
+				    Origen = GoogleBigQuery.Database([BillingProject = Proyecto]),
+				    Base = Origen{[Name = Proyecto]}[Data],
+				    Esquema = Base{[Name = "repuestos", Kind = "Schema"]}[Data],
+				    Tabla = Esquema{[Name = "stock_diario", Kind = "Table"]}[Data],
+				    Columnas = Table.SelectColumns(Tabla, {"cod_producto", "fecha", "stock"}),
+				    Tipos = Table.TransformColumnTypes(Columnas, {{"cod_producto", type text}, {"fecha", type date}, {"stock", Int64.Type}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+
